@@ -116,11 +116,16 @@ The best setup had no link at all:
 Claude read the right skill every time, `/hild-scope` still worked, and no
 run acted before agreeing a scope.
 
-**Caveats.**
-- HILD's session-start hook already points Claude at the skill files, which
-  partly does the link's job. A small follow-up check with the hook off is
-  proposed.
-- Interactive and multi-turn sessions were not tested.
+**Confirmed with the hook off.** HILD's session-start hook also points Claude at
+a skill file, which could have done part of the link's job. A
+[check with the hook removed](https://github.com/Motor-Learning-Lab/HILD/issues/19#issuecomment-6748912826)
+found no difference: with or without the link, Claude picked the right skill
+first in all 12 runs. The recommendation is to **drop the link** in a follow-up
+change. Interactive and multi-turn sessions were not tested.
+
+**The hook also misdirected Claude.** Its instruction to begin every session
+with an orientation made Claude load the orientation skill even when asked to
+start new work. Its wording should be fixed in the same follow-up.
 
 **A defect found along the way.** The installer's `CLAUDE.md` links to
 `AGENTS.md` with an ordinary Markdown link. Claude Code does not load a file
