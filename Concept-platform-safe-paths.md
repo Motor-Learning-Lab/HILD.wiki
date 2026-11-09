@@ -70,6 +70,11 @@ Related: [[Concept-symlinks-across-platforms]] covers the one installed item tha
   its bytes no longer match the recorded hash. `--verify` would then report it as
   `LOCAL CHANGE (preserved)` even though nobody edited it. This would not cause
   a failure, but it would mislead.
+- **`write_text` changes line endings on Windows.** Without `newline="\n"`,
+  Python writes `\r\n` on Windows. This was observed on 2026-11-09:
+  `wiki_status.py --write` produced `Status-board.md` with CRLF endings, and Git
+  converted them back to LF when committing. The installer is not affected:
+  it writes bytes.
 - **Commands are not uniform across platforms.** This is also open.
   - [`session_context.sh` line 63](https://github.com/Motor-Learning-Lab/HILD/blob/938b741d1290248d0e8d78e18071e548e0db2664/HILD/scripts/session_context.sh#L63)
     calls `python3`, and the
