@@ -94,8 +94,39 @@ later failure* into an *immediate, explained refusal*:
   offered as native skills.
 - **Alternatives not evaluated:**
   - copying the skills into `.claude/skills` (a second copy that can drift out of date);
-  - Windows directory junctions (Git does not record them);
-  - finding out whether Claude Code can read `.agents/skills` directly.
+  - Windows directory junctions (Git does not record them).
+
+## Can HILD do without the link? (scope #19, 2026-11-09)
+
+[Scope #19](https://github.com/Motor-Learning-Lab/HILD/issues/19) tested this.
+
+**What the documentation says.** Claude Code finds *native* skills only in
+`.claude/skills/`. There is no documented way to point it at `.agents/skills/`
+([findings](https://github.com/Motor-Learning-Lab/HILD/issues/19#issuecomment-6740283682)).
+Without the link, Claude can still follow written instructions that say where
+the skill files are.
+
+**What happened in practice.** In 52 headless runs on Windows, written
+instructions worked as well as native skills or better
+([results](https://github.com/Motor-Learning-Lab/HILD/issues/19#issuecomment-6746746079)).
+The best setup had no link at all:
+- `CLAUDE.md` contains `@AGENTS.md`, which loads `AGENTS.md` into every session;
+- `AGENTS.md` contains a short index naming each skill, when to use it, and its file.
+
+Claude read the right skill every time, `/hild-scope` still worked, and no
+run acted before agreeing a scope.
+
+**Caveats.**
+- HILD's session-start hook already points Claude at the skill files, which
+  partly does the link's job. A small follow-up check with the hook off is
+  proposed.
+- Interactive and multi-turn sessions were not tested.
+
+**A defect found along the way.** The installer's `CLAUDE.md` links to
+`AGENTS.md` with an ordinary Markdown link. Claude Code does not load a file
+through such a link, and it does not read `AGENTS.md` by itself when a
+`CLAUDE.md` exists. So in installed repositories, Claude may never see the
+project instructions.
 
 ## Sources
 
