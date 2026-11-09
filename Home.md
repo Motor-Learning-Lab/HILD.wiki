@@ -14,7 +14,7 @@ one who can mark a page `understood`. The [[Status-board]] lists every page by s
 
 - [[Concept-first-time-installation]]: what the installer adds, who consents to each step, and how to recover when something goes wrong.
 - [[Concept-symlinks-across-platforms]]: how the `.claude/skills` link behaves on each platform, and what Claude Code on Windows actually sees.
-- [[Concept-platform-safe-paths]]: how HILD records paths and text so that a record means the same thing on every operating system.
+- [[Concept-platform-independence]]: how HILD copes with differences between operating systems: paths, text encoding, line endings, symbolic links, shells, file permissions and upper or lower case in names.
 
 ## Page kinds
 

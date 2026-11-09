@@ -3,7 +3,7 @@
 **Concepts**
 - [[Concept-first-time-installation]]
 - [[Concept-symlinks-across-platforms]]
-- [[Concept-platform-safe-paths]]
+- [[Concept-platform-independence]]
 
 **Code** — none yet
 

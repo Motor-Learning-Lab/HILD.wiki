@@ -95,7 +95,7 @@ clear permission, and any failure needs a safe way back.
 - [PR #11](https://github.com/Motor-Learning-Lab/HILD/pull/11): the Windows, consent and verification corrections.
 - [Decision 0004](https://github.com/Motor-Learning-Lab/HILD/blob/main/HILD/decisions/0004-selectable-agent-integrations.md): one shared skills source, with an adapter for each agent you select.
 - [Decision 0006](https://github.com/Motor-Learning-Lab/HILD/blob/main/HILD/decisions/0006-scope-issue-approval-gate.md): the scope issue must be approved before installation starts.
-- [[Concept-platform-safe-paths]]: why the record uses `/` paths everywhere.
+- [[Concept-platform-independence]]: why the record uses `/` paths everywhere.
 
 ## Sources
 

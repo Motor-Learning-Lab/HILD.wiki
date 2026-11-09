@@ -104,4 +104,4 @@ later failure* into an *immediate, explained refusal*:
 - Evidence: the [second pilot](https://github.com/Motor-Learning-Lab/HILD/issues/4#issuecomment-6253200260),
   the [2026-10-28 trial](https://github.com/opherdonchin/HILD-onboarding-ipad-2026-10/pull/2),
   and the [ProbabilisticMachineLearning integration](https://github.com/Motor-Learning-Lab/HILD/issues/4#issuecomment-6660677329).
-- Related: [[Concept-platform-safe-paths]].
+- Related: [[Concept-platform-independence]].
