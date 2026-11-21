@@ -26,7 +26,7 @@ Claude Code no longer treats HILD's skills as *native* skills: their description
 
 ## Why not a symlink (history)
 
-Until PR #26 the installer made `.claude/skills` a symbolic link to `../.agents/skills`. Git stores such a link as a small entry; on a clone or checkout with `core.symlinks=false` (the Git for Windows default), it writes a plain text file instead, and Claude Code silently sees no skills. The [2026-10-28 Windows trial](https://github.com/opherdonchin/HILD-onboarding-ipad-2026-10/pull/2) hit exactly this after a successful install. PR #11 made the installer refuse unsafe settings, but that left HILD policing each clone's Git configuration. [Scope #19](https://github.com/Motor-Learning-Lab/HILD/issues/19) then showed the index works as well without any link, so PR #26 removed the link and the checks.
+Until PR #26 the installer made `.claude/skills` a symbolic link to `../.agents/skills`. Git stores such a link as a small entry; on a clone or checkout with `core.symlinks=false` (the Git for Windows default), it writes a plain text file instead, and Claude Code silently sees no skills. The [2026-10-28 Windows trial](https://github.com/Motor-Learning-Lab/HILD/issues/12#issuecomment-7070037492) hit exactly this after a successful install. PR #11 made the installer refuse unsafe settings, but that left HILD policing each clone's Git configuration. [Scope #19](https://github.com/Motor-Learning-Lab/HILD/issues/19) then showed the index works as well without any link, so PR #26 removed the link and the checks.
 
 ## Easy to get wrong
 
