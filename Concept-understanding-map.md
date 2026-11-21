@@ -63,7 +63,7 @@ Points worth holding on to:
 
 - `not-written` is the only status never written on a page, because there is no page ([L346-L348](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L346-L348)).
 - **`needs-revision` and `needs-review` point in opposite directions.** The first says the *page* must change; the second says *you* must read it again ([L350-L351](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L350-L351)).
-  - Example: you read a page, find it unclear, and mark it `needs-revision`; the agent rewrites it. Separately, a fast-track change merges without a full explanation; the related pages become `needs-review`, meaning you owe them a read ([L301-L303](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L301-L303)).
+  - Example: you read a page, find it unclear, and mark it `needs-revision`; the agent rewrites it. Separately, a fast-track change merges without a full explanation; the related pages become `needs-review`, meaning you owe them a read. This applies to any page whose subject the change alters, even one you had marked `understood`: approving a PR does not by itself mean a page is understood (clarified by the researcher on 2026-11-21; see [scope #22](https://github.com/Motor-Learning-Lab/HILD/issues/22)) ([L301-L303](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L301-L303)).
 - If you retract an earlier `understood`, the page status is updated, normally to `needs-review` or `needs-revision`, rather than treating the old status as authoritative ([L356-L360](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L356-L360)).
 
 ## Who writes, and when the wiki is pushed
@@ -86,6 +86,8 @@ Points worth holding on to:
 
 The board is only as current as the last time the script was run.
 
+**No issue is opened automatically.** The process says "an issue is opened" for stale pages ([L362-L364](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L362-L364)), but no tool does this. The researcher decided on 2026-11-21 that, for now, the `stale` status is the signal: agents and the researcher search for it, and the Status board lists it. Automatic surfacing is future work, and the process text is being corrected under [scope #22](https://github.com/Motor-Learning-Lab/HILD/issues/22).
+
 ## Easy to get wrong
 
 - **`draft` is the agent's claim, not yours.** Only you can set `understood` ([L341](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L341)).
@@ -93,11 +95,10 @@ The board is only as current as the last time the script was run.
 - **"Stale" is a size test, not a meaning test.** A ten-line change can be irrelevant to the page, and a small change can invalidate it. The count prompts a look; it is not a verdict.
 - **`As of` must be a `main` commit**, not a temporary PR branch ([template](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/templates/wiki-code-page.md#L8-L10)). Pages that describe unmerged work (like this one) therefore cannot use the staleness check as designed, which is why concept pages here name their source commit in the `Describes` row instead.
 
-## Questions for the reviewer
+## Known inconsistency
 
-- The process says an issue is opened for stale pages once tooling is installed ([L362-L364](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L362-L364)). I found no code in `wiki_status.py` that opens one. Is that meant to be a manual agent step or future tooling?
 - The process's skill table still calls the understanding-map skill `understood` ([L443](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L443)); its folder is [`hild-understood`](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/.agents/skills/hild-understood/SKILL.md). This is an old name, noted in the [scope #18 audit](https://github.com/Motor-Learning-Lab/HILD/issues/18#issuecomment-7066427222) for correction.
 
 ## Related pages
 
-[[Concept-hild-in-brief]], [[Concept-durable-state]], [[Concept-approval-tracks]], [[Code-wiki-status]], [[Process-skills-session-cycle]], [[Guide-hild-in-an-hour]]
+[[Concept-hild-in-brief]], [[Concept-durable-state]], [[Concept-review-and-acceptance]], [[Code-wiki-status]], [[Process-skills-session-cycle]], [[Guide-hild-in-an-hour]]

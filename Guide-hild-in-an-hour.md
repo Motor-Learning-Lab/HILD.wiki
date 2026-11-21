@@ -16,7 +16,7 @@ The pages explain the process. They are not the rules: [`HILD/process.md`](https
 |---|---|---|---|
 | 1 | [[Concept-hild-in-brief]] | 10 min | What HILD is for; the five outcomes it requires; which parts are only the GitHub-based way of achieving them. |
 | 2 | [[Concept-scope-agreements]] | 12 min | Why work starts with a written scope; why approving the actual issue differs from agreeing in chat; what the agent may do inside a scope. |
-| 3 | [[Concept-approval-tracks]] | 12 min | What a PR explanation must do for you; the four review tracks; why only you accept and merge. |
+| 3 | [[Concept-review-and-acceptance]] | 12 min | What a PR explanation must do for you; the four review tracks; why only you accept and merge. |
 | 4 | [[Concept-durable-state]] | 8 min | What the plan, journal and decision records each hold, and when each changes. |
 | 5 | [[Concept-understanding-map]] | 10 min | What this wiki is and is not; page statuses and who sets them; what "stale" means. |
 | 6 | [[Concept-session-orientation]] | 8 min | How a session starts: hook, script, skill and process, and why the hook is optional. |

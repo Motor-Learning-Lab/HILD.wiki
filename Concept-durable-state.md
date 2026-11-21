@@ -77,10 +77,10 @@ The lifecycle repeats this: update plan and journal at meaningful milestones whi
 - **Committing a decision straight to `main`.** The process forbids it ([L519-L520](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L519-L520)).
 - **Described is not installed.** The compaction hooks and session-start gap check are described, but "a procedure described here is not evidence it has been installed or tested" ([L72-L74](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L72-L74)).
 
-## Questions for the reviewer
+## Not yet specified
 
-- The plan is "rewritten in place" with old versions "in `main`'s history" ([L488-L489](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L488-L489)), yet plan and journal are also updated on PR branches during work ([L107-L109](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L107-L109)), and direct commits to `main` need the researcher's authorization ([L130-L133](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L130-L133)). The source does not say where plan updates between milestones should be committed. Is this settled elsewhere?
+**Where plan updates are committed between milestones.** The plan is "rewritten in place", with old versions "in `main`'s history" ([L488-L489](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L488-L489)). During work, the plan and journal are also updated on pull-request branches ([L107-L109](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L107-L109)). The process does not yet say which branch a plan update between milestones belongs on; the researcher confirmed on 2026-11-21 that this is unspecified. The process will say so explicitly ([scope #22](https://github.com/Motor-Learning-Lab/HILD/issues/22)).
 
 ## Related pages
 
-[[Concept-hild-in-brief]], [[Concept-understanding-map]], [[Concept-session-orientation]], [[Concept-approval-tracks]], [[Process-skills-session-cycle]], [[Guide-hild-in-an-hour]]
+[[Concept-hild-in-brief]], [[Concept-understanding-map]], [[Concept-session-orientation]], [[Concept-review-and-acceptance]], [[Process-skills-session-cycle]], [[Guide-hild-in-an-hour]]

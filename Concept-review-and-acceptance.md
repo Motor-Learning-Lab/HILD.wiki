@@ -78,7 +78,7 @@ If independent work left provisional choices, the template has an optional
 ([L56-L61](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/templates/pr-explanation.md#L56-L61); see
 [[Concept-scope-agreements]]).
 
-## Part 2: the four tracks
+## Part 2: how deep to review — the four tracks
 
 The agent gives the actual PR link and the current explanation and asks for
 review. The PR description proposes a track; the researcher chooses, and may
@@ -87,7 +87,7 @@ status link sent without a request, is not human review.
 
 | Track | For | Review expected |
 |---|---|---|
-| **Trivial** | Typos, plain wording changes, pinned dependency bumps, `explore_` notebooks | Brief inspection; no formal explain-back |
+| **Trivial** | Typos, plain wording changes, pinned dependency bumps | Brief inspection; no formal explain-back |
 | **Read** | Documentation, process text, decision records | Read the change and raise questions |
 | **Full** | Code and changes whose behavior is not evident from text | Explain back what changed and why; the agent checks that against actual behavior |
 | **Fast** | Code, when immediate detailed review is not worthwhile | Confirm purpose, inputs and outputs, and affected areas |
@@ -104,7 +104,11 @@ work ([L299-L300](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3
 the agent labels the PR `understanding-debt`, creates a follow-up issue, and
 marks related wiki pages `needs-review`
 ([L301-L303](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L301-L303)). The debt is visible and gets
-scheduled rather than forgotten. The trivial list starts conservative and the
+scheduled rather than forgotten. **Any page whose subject the change
+alters becomes `needs-review`, including a page you had marked `understood`.**
+Approving a PR has never by itself meant that the related pages are understood.
+(The researcher clarified this on 2026-11-21; the process text is being updated
+under [scope #22](https://github.com/Motor-Learning-Lab/HILD/issues/22).) The trivial list starts conservative and the
 researcher may recalibrate it ([L302-L303](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L302-L303)).
 
 **Example.** The agent proposed the full track for
@@ -142,17 +146,6 @@ see [[Concept-durable-state]]).
 - Choosing the fast track and not creating the debt record.
 - Assuming a long explanation suits a big change. The process says the opposite:
   split the change.
-
-## Questions for the reviewer
-
-- The process lists `understood` as a wiki status the reviewer sets
-  ([L341](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L341-L341)), but the fast track marks pages
-  `needs-review`. Is a page that the reviewer previously marked `understood`
-  expected to change to `needs-review` when a fast-track PR affects it?
-  The source does not say.
-- "Trivial" includes `explore_` notebooks
-  ([L294](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L294-L294)), which is a convention of the original
-  research project. Should this entry be treated as local to that project?
 
 ## Related pages
 

@@ -6,7 +6,7 @@
 **Concepts**
 - [[Concept-hild-in-brief]]
 - [[Concept-scope-agreements]]
-- [[Concept-approval-tracks]]
+- [[Concept-review-and-acceptance]]
 - [[Concept-durable-state]]
 - [[Concept-understanding-map]]
 - [[Concept-session-orientation]]

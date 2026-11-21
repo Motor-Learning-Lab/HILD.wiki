@@ -76,7 +76,7 @@ scope issue ─► branch + draft PR ─► work in small commits ─► explana
 
 In words ([L99-L128](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L99-L128)): you and the agent agree a scope, and you approve it on the issue. The agent works on a branch and opens a draft PR at the first push. It commits in small steps and records milestones in the plan and journal. It writes the PR description as a layered explanation. You review at a depth you choose. The last commit removes temporary material, you squash-merge, and the agent finishes the records and drafts the agreed wiki pages.
 
-Small fixes may go straight to `main` if you explicitly allow it; decision records never do ([L130-L133](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L130-L133)). Details: [[Concept-scope-agreements]], [[Concept-approval-tracks]].
+Small fixes may go straight to `main` if you explicitly allow it; decision records never do ([L130-L133](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L130-L133)). Details: [[Concept-scope-agreements]], [[Concept-review-and-acceptance]].
 
 ## Where each kind of thing lives
 
@@ -104,4 +104,4 @@ These are defaults. An established project may configure each location separatel
 
 ## Related pages
 
-[[Concept-scope-agreements]] · [[Concept-approval-tracks]] · [[Concept-understanding-map]] · [[Concept-durable-state]] · [[Concept-session-orientation]] · [[Concept-platform-independence]] · [[Guide-hild-in-an-hour]]
+[[Concept-scope-agreements]] · [[Concept-review-and-acceptance]] · [[Concept-understanding-map]] · [[Concept-durable-state]] · [[Concept-session-orientation]] · [[Concept-platform-independence]] · [[Guide-hild-in-an-hour]]

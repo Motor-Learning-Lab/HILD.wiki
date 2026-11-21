@@ -47,7 +47,18 @@ It is built to tolerate failure: "a missing tool or no network must never break 
 
 The skill asks for about fifteen lines, leading with what needs the human: **Needs you**, **Where we are**, **Since last time**, **Understanding debt**, **Next** ([L16-L24](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/.agents/skills/hild-orient/SKILL.md#L16-L24)). In ordinary supervised work the agent then waits for your reply before starting unapproved nontrivial work ([L25-L28](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/.agents/skills/hild-orient/SKILL.md#L25-L28)). It also warns: "A hook firing is not evidence that orientation was delivered or understood" ([L30](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/.agents/skills/hild-orient/SKILL.md#L30)).
 
-## The hook is optional
+## What "automatic" means
+
+The process lists the orientation as happening at the "Start of every session (automatic)" ([L271](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L271)). The researcher clarified on 2026-11-21 that **automatic** means the orientation happens by default when a session opens, **without you having to ask for it**. It does not mean that one particular mechanism is required. The process text is being made explicit under [scope #22](https://github.com/Motor-Learning-Lab/HILD/issues/22).
+
+There are two ways to make it happen by default:
+
+- **A session-start hook**, in agents that support one. The agent runs the collector script when the session opens, and the facts are already in front of it.
+- **A standing instruction**, in `AGENTS.md` or an equivalent file the agent always reads. It tells the agent to orient at the start of a session. The agent then gathers the facts itself, following the skill.
+
+Either way the orientation is automatic. That is the sense in which the hook is optional: it is one way to make orientation automatic, not a precondition for it.
+
+## Without a hook
 
 The skill calls the hook and the collector "helpful reference mechanisms, not prerequisites" ([L10-L12](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/.agents/skills/hild-orient/SKILL.md#L10-L12)). Without a hook it tells the agent to read the plan, journal, Git history, issues, PRs and wiki status itself, and not to assume the script exists ([L14](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/.agents/skills/hild-orient/SKILL.md#L14)). The agent setup page says the same: "No HILD procedure requires a hook to function; the hook only reduces the work of gathering facts" ([agent-setup L52-L54](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/agent-setup.md#L52-L54)). If there is no working hook, you open a chat and explicitly request `hild-orient`.
 
@@ -79,11 +90,6 @@ A follow-up change to the wording is proposed in the issue (orient when the firs
 - Assuming the hook ran. The templates are untested in live Codex and Copilot sessions per [agent-setup L19-L20](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/agent-setup.md#L19-L20), and the setup page records no live test of the Claude Code hook either (its Claude row mentions only the symlink, [L21](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/agent-setup.md#L21)).
 - Assuming the script's output is the orientation. It is raw facts; the skill and the agent produce the report.
 - Assuming the plan and journal are complete. The skill tells the agent to check for missing work rather than trust them ([L15](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/.agents/skills/hild-orient/SKILL.md#L15)).
-
-## Questions for the reviewer
-
-- The process's presentations table lists the orientation as "Start of every session (automatic)" ([L271](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L271)), yet the skill and setup page say no hook is required. Is "automatic" meant to hold only where a hook works?
-- The process's worked example names the skill `orient` and describes the original project's setup ([L422-L428](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L422-L428)); here the skill is `hild-orient`. Is that wording intentionally left as history?
 
 ## Related pages
 

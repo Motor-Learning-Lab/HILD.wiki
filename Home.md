@@ -18,7 +18,7 @@ one who can mark a page `understood`. The [[Status-board]] lists every page by s
 
 - [[Concept-hild-in-brief]]: what HILD is for, the five outcomes it requires, and what the GitHub-based reference implementation adds.
 - [[Concept-scope-agreements]]: the written scope that bounds the agent's authority, and the two separate agreements behind it.
-- [[Concept-approval-tracks]]: the PR explanation, the four review tracks, and why only the researcher accepts and merges.
+- [[Concept-review-and-acceptance]]: the PR explanation, the four review tracks, and why only the researcher accepts and merges.
 - [[Concept-durable-state]]: the plan, journal and decision records, and when each is updated.
 - [[Concept-understanding-map]]: what this wiki is and is not, page statuses, and staleness.
 - [[Concept-session-orientation]]: how a session starts, using a hook, a script, a skill and the process.
