@@ -1,6 +1,15 @@
 **[[Home]]** · [[Status-board]]
 
+**Guides**
+- [[Guide-hild-in-an-hour]]
+
 **Concepts**
+- [[Concept-hild-in-brief]]
+- [[Concept-scope-agreements]]
+- [[Concept-approval-tracks]]
+- [[Concept-durable-state]]
+- [[Concept-understanding-map]]
+- [[Concept-session-orientation]]
 - [[Concept-first-time-installation]]
 - [[Concept-symlinks-across-platforms]]
 - [[Concept-platform-independence]]

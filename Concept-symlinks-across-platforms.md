@@ -4,6 +4,8 @@
 | **Status** | draft |
 | **Describes** | [PR #11](https://github.com/Motor-Learning-Lab/HILD/pull/11) at [`938b741`](https://github.com/Motor-Learning-Lab/HILD/tree/938b741d1290248d0e8d78e18071e548e0db2664) (unmerged) |
 
+> **Pending change.** [Scope #19](https://github.com/Motor-Learning-Lab/HILD/issues/19) recommends dropping the `.claude/skills` link in favor of an `@AGENTS.md` import plus a skills index; see [the section below](#can-hild-do-without-the-link-scope-19-2026-11-09). If the follow-up change is made, this page will be rewritten.
+
 ## The idea
 
 A **symbolic link** (symlink) is a file-system entry that points to another

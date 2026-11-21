@@ -10,8 +10,18 @@ disagreement is a reason to check that the reviewer is still on top of the work.
 The agent drafts pages. The reviewer reads them, edits them, and is the only
 one who can mark a page `understood`. The [[Status-board]] lists every page by status.
 
+## Start here
+
+- [[Guide-hild-in-an-hour]]: a reading path through the concept pages below.
+
 ## Concepts
 
+- [[Concept-hild-in-brief]]: what HILD is for, the five outcomes it requires, and what the GitHub-based reference implementation adds.
+- [[Concept-scope-agreements]]: the written scope that bounds the agent's authority, and the two separate agreements behind it.
+- [[Concept-approval-tracks]]: the PR explanation, the four review tracks, and why only the researcher accepts and merges.
+- [[Concept-durable-state]]: the plan, journal and decision records, and when each is updated.
+- [[Concept-understanding-map]]: what this wiki is and is not, page statuses, and staleness.
+- [[Concept-session-orientation]]: how a session starts, using a hook, a script, a skill and the process.
 - [[Concept-first-time-installation]]: what the installer adds, who consents to each step, and how to recover when something goes wrong.
 - [[Concept-symlinks-across-platforms]]: how the `.claude/skills` link behaves on each platform, and what Claude Code on Windows actually sees.
 - [[Concept-platform-independence]]: how HILD copes with differences between operating systems: paths, text encoding, line endings, symbolic links, shells, file permissions and upper or lower case in names.
