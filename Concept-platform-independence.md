@@ -113,15 +113,9 @@ whatever the host uses.
 
 ## Symbolic links
 
-**The difference.** HILD makes `.claude/skills` a link to `.agents/skills`.
-Whether that link exists on disk depends on two things outside the
-repository: Windows permissions, and each clone's `core.symlinks` setting.
-See [[Concept-symlinks-across-platforms]] for the full explanation.
+**The difference.** Whether a symbolic link survives a Git checkout depends on settings outside the repository: Windows permissions, and each clone's `core.symlinks` setting.
 
-**HILD's position.** It is like line endings: HILD does not change these
-settings. It refuses to install when they are unsafe, reports the problem
-during verification, and asks the researcher. A planned test may make the link
-unnecessary altogether.
+**HILD's position.** HILD no longer creates any symbolic link. Until [PR #26](https://github.com/Motor-Learning-Lab/HILD/pull/26) it made `.claude/skills` a link, which broke on Windows; Claude Code now finds the skills through `AGENTS.md` instead ([[Concept-skill-discovery]]). The installer still refuses to write through a symlinked folder that already exists, as a general safety check.
 
 ## Shells and commands
 
@@ -185,4 +179,4 @@ gives the researcher depends on which machine produced it.
 - [PR #11](https://github.com/Motor-Learning-Lab/HILD/pull/11) and the [Windows pilot findings](https://github.com/Motor-Learning-Lab/HILD/issues/4#issuecomment-6253200260).
 - Python: [`PurePath.as_posix()`](https://docs.python.org/3/library/pathlib.html#pathlib.PurePath.as_posix), [text encoding](https://docs.python.org/3/library/io.html#text-encoding).
 - Git: [`gitattributes` — end-of-line conversion](https://git-scm.com/docs/gitattributes#_end_of_line_conversion), [`core.autocrlf`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-coreautocrlf), [`core.fileMode`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-corefileMode), [`core.ignoreCase`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-coreignoreCase).
-- Related: [[Concept-symlinks-across-platforms]], [[Concept-first-time-installation]].
+- Related: [[Concept-skill-discovery]], [[Concept-first-time-installation]].

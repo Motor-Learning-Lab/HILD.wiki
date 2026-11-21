@@ -11,7 +11,7 @@
 - [[Concept-understanding-map]]
 - [[Concept-session-orientation]]
 - [[Concept-first-time-installation]]
-- [[Concept-symlinks-across-platforms]]
+- [[Concept-skill-discovery]]
 - [[Concept-platform-independence]]
 
 **Code** — none yet

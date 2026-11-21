@@ -4,6 +4,8 @@
 | **Status** | draft |
 | **Describes** | [PR #11](https://github.com/Motor-Learning-Lab/HILD/pull/11) at [`938b741`](https://github.com/Motor-Learning-Lab/HILD/tree/938b741d1290248d0e8d78e18071e548e0db2664) (unmerged) |
 
+> **Changed since this commit.** [PR #26](https://github.com/Motor-Learning-Lab/HILD/pull/26) removed the `.claude/skills` link and the installer's refusal over Git symlink settings; Claude Code now finds the skills through `AGENTS.md` ([[Concept-skill-discovery]]). The consent steps and safety checks below are otherwise unchanged, but the line links point at the older commit.
+
 ## The idea
 
 HILD's installer, [`install_hild.py`](https://github.com/Motor-Learning-Lab/HILD/blob/938b741d1290248d0e8d78e18071e548e0db2664/HILD/scripts/install_hild.py),
@@ -36,7 +38,6 @@ The script supplies *safety*: it cannot damage anything that already exists.
 |---|---|---|
 | Approve the actual scope issue | Researcher, recorded on the issue | Agent instructions only ([L1–9](https://github.com/Motor-Learning-Lab/HILD/blob/938b741d1290248d0e8d78e18071e548e0db2664/.agents/skills/hild-integrate/first-install.md#L1-L9), [L54–58](https://github.com/Motor-Learning-Lab/HILD/blob/938b741d1290248d0e8d78e18071e548e0db2664/.agents/skills/hild-integrate/first-install.md#L54-L58)) |
 | See what would be installed | Nobody needs to decide: preview is the default | Code ([L362–368](https://github.com/Motor-Learning-Lab/HILD/blob/938b741d1290248d0e8d78e18071e548e0db2664/HILD/scripts/install_hild.py#L362-L368)) |
-| Turn on symlinks in Git (Claude on Windows) | Researcher | The code refuses to continue ([L358–361](https://github.com/Motor-Learning-Lab/HILD/blob/938b741d1290248d0e8d78e18071e548e0db2664/HILD/scripts/install_hild.py#L358-L361)); the instructions say to ask ([L43–48](https://github.com/Motor-Learning-Lab/HILD/blob/938b741d1290248d0e8d78e18071e548e0db2664/.agents/skills/hild-integrate/first-install.md#L43-L48)). See [[Concept-symlinks-across-platforms]]. |
 | Run `--apply` | Researcher, as a **separate** permission from choosing an approach | Agent instructions only ([L76–81](https://github.com/Motor-Learning-Lab/HILD/blob/938b741d1290248d0e8d78e18071e548e0db2664/.agents/skills/hild-integrate/first-install.md#L76-L81)) |
 | Commit, push, open a draft PR | Agent, within the approved scope | Process |
 | Merge | Researcher only | Process |

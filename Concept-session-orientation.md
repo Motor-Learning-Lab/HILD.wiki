@@ -76,21 +76,16 @@ Only what [`agent-setup.md`](https://github.com/Motor-Learning-Lab/HILD/blob/068
 
 The setup page also says that neither installed files nor valid configuration "proves that a real agent has discovered or used the skills" ([L13-L15](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/agent-setup.md#L13-L15)), and asks that **installed**, **discovered**, **executed** and **used by the agent** be recorded separately ([L63-L64](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/agent-setup.md#L63-L64)). Whether a hook ran in a live session is a separate question from whether its JSON is valid.
 
-## Pending change from scope #19 (not decided)
+## Changed in PR #26: the hook no longer replaces your request
 
-[Scope #19](https://github.com/Motor-Learning-Lab/HILD/issues/19) tested what Claude Code sees, in headless runs on Windows. Two of its findings concern this page:
-
-1. **The wording can override your first request.** The collector's text tells the agent: "When the reviewer sends their first message, begin with an orientation built from this data" ([L9-L11](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/scripts/session_context.sh#L9-L11)). In the issue's [runs](https://github.com/Motor-Learning-Lab/HILD/issues/19#issuecomment-6746746079), with the hook on, a "let's start work" prompt loaded `hild-orient` instead of `hild-scope` in most runs; with the hook removed, the right skill was chosen every time.
-2. **It names the skill's file path** (`.agents/skills/hild-orient/SKILL.md`, same lines). In those runs this partly did the job that native skill discovery was meant to do, so the hook confounded the comparison ([confirmation check](https://github.com/Motor-Learning-Lab/HILD/issues/19#issuecomment-6748912826)).
-
-A follow-up change to the wording is proposed in the issue (orient when the first message asks for status, or briefly before handling something else). **It is pending: it needs its own approval and has not been decided or made.** This page describes the script as it stands at the commit above.
+[Scope #19](https://github.com/Motor-Learning-Lab/HILD/issues/19) found that the old wording, "When the reviewer sends their first message, begin with an orientation built from this data", made Claude load `hild-orient` even when the first message asked to start work ([runs](https://github.com/Motor-Learning-Lab/HILD/issues/19#issuecomment-6746746079), [confirmation check](https://github.com/Motor-Learning-Lab/HILD/issues/19#issuecomment-6748912826)). [PR #26](https://github.com/Motor-Learning-Lab/HILD/pull/26) changed it ([L9-L13](https://github.com/Motor-Learning-Lab/HILD/blob/1ba9e05/HILD/scripts/session_context.sh#L9-L13)) to say: orient from this data, but "If that message asks for something other than status, keep the orientation brief and then handle the request; do not let the orientation replace it." This matches the process's definition of automatic orientation. The behavior of the new wording has not yet been tested live.
 
 ## Easy to get wrong
 
-- Assuming the hook ran. The templates are untested in live Codex and Copilot sessions per [agent-setup L19-L20](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/agent-setup.md#L19-L20), and the setup page records no live test of the Claude Code hook either (its Claude row mentions only the symlink, [L21](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/agent-setup.md#L21)).
+- Assuming the hook ran. The templates are untested in live Codex and Copilot sessions per [agent-setup L19-L20](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/agent-setup.md#L19-L20), and the setup page records no live test of the Claude Code hook either.
 - Assuming the script's output is the orientation. It is raw facts; the skill and the agent produce the report.
 - Assuming the plan and journal are complete. The skill tells the agent to check for missing work rather than trust them ([L15](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/.agents/skills/hild-orient/SKILL.md#L15)).
 
 ## Related pages
 
-[[Concept-hild-in-brief]] · [[Concept-durable-state]] · [[Concept-understanding-map]] · [[Concept-symlinks-across-platforms]] · [[Code-session-context]] · [[Code-wiki-status]] · [[Code-agent-hooks-and-templates]] · [[Process-skills-session-cycle]] · [[Process-skills-overview]]
+[[Concept-hild-in-brief]] · [[Concept-durable-state]] · [[Concept-understanding-map]] · [[Concept-skill-discovery]] · [[Code-session-context]] · [[Code-wiki-status]] · [[Code-agent-hooks-and-templates]] · [[Process-skills-session-cycle]] · [[Process-skills-overview]]

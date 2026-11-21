@@ -25,7 +25,7 @@ The order follows the life of one piece of work: agree it (2), review and accept
 
 ## Where to go next
 
-- **The installer:** [[Concept-first-time-installation]], then [[Concept-symlinks-across-platforms]] and [[Concept-platform-independence]]. A fuller path, [[Guide-maintaining-the-installer]], follows once the code pages exist.
+- **The installer:** [[Concept-first-time-installation]], then [[Concept-skill-discovery]] and [[Concept-platform-independence]]. A fuller path, [[Guide-maintaining-the-installer]], follows once the code pages exist.
 - **How skills are written:** [[Resource-skill-authoring-guidance]].
 - **Not yet written:** code pages for the three scripts, and process pages for the skills. They wait for the integration branch to reach `main` and for the skills rewrite under [scope #18](https://github.com/Motor-Learning-Lab/HILD/issues/18). The [page plan](https://github.com/Motor-Learning-Lab/HILD/issues/20#issuecomment-7066388119) lists them.
 

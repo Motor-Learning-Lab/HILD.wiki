@@ -23,7 +23,7 @@ one who can mark a page `understood`. The [[Status-board]] lists every page by s
 - [[Concept-understanding-map]]: what this wiki is and is not, page statuses, and staleness.
 - [[Concept-session-orientation]]: how a session starts, using a hook, a script, a skill and the process.
 - [[Concept-first-time-installation]]: what the installer adds, who consents to each step, and how to recover when something goes wrong.
-- [[Concept-symlinks-across-platforms]]: how the `.claude/skills` link behaves on each platform, and what Claude Code on Windows actually sees.
+- [[Concept-skill-discovery]]: how each agent finds HILD's skills, and why Claude Code uses an index in `AGENTS.md` rather than a symlink.
 - [[Concept-platform-independence]]: how HILD copes with differences between operating systems: paths, text encoding, line endings, symbolic links, shells, file permissions and upper or lower case in names.
 
 ## Resources

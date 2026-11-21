@@ -167,7 +167,7 @@ warns that skills fetching external URLs are riskier because the fetched content
    ("optimal performance") with no data on the pages read.
 7. **Which agent reads which folder.** Copilot reads `.claude/skills` and `.agents/skills`; Codex is documented for
    `.agents/skills` only; Claude Code for `.claude/skills` only (visible text). See
-   [[Concept-symlinks-across-platforms]] and the scope #19 finding that Claude can be pointed at skills
+   [[Concept-skill-discovery]] and the scope #19 finding that Claude can be pointed at skills
    through `AGENTS.md` instead of a link.
 
 ## How it applies to HILD
@@ -242,4 +242,4 @@ roughly a dozen skills or if audits keep finding the same defects.
 
 ## Related pages
 
-[[Concept-symlinks-across-platforms]], [[Concept-platform-independence]].
+[[Concept-skill-discovery]], [[Concept-platform-independence]].
