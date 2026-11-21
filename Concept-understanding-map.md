@@ -63,7 +63,7 @@ Points worth holding on to:
 
 - `not-written` is the only status never written on a page, because there is no page ([L346-L348](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L346-L348)).
 - **`needs-revision` and `needs-review` point in opposite directions.** The first says the *page* must change; the second says *you* must read it again ([L350-L351](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L350-L351)).
-  - Example: you read a page, find it unclear, and mark it `needs-revision`; the agent rewrites it. Separately, a fast-track change merges without a full explanation; the related pages become `needs-review`, meaning you owe them a read. This applies to any page whose subject the change alters, even one you had marked `understood`: approving a PR does not by itself mean a page is understood (clarified by the researcher on 2026-11-21; see [scope #22](https://github.com/Motor-Learning-Lab/HILD/issues/22)) ([L301-L303](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L301-L303)).
+  - Example: you read a page, find it unclear, and mark it `needs-revision`; the agent rewrites it. Separately, a fast-track change merges without a full explanation; the related pages become `needs-review`, meaning you owe them a read. This applies to any page whose subject the change alters, even one you had marked `understood`: approving a PR does not by itself mean a page is understood ([L362-L365](https://github.com/Motor-Learning-Lab/HILD/blob/81d43ad/HILD/process.md#L362-L365), added by [PR #25](https://github.com/Motor-Learning-Lab/HILD/pull/25)) ([L301-L303](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L301-L303)).
 - If you retract an earlier `understood`, the page status is updated, normally to `needs-review` or `needs-revision`, rather than treating the old status as authoritative ([L356-L360](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L356-L360)).
 
 ## Who writes, and when the wiki is pushed
@@ -74,7 +74,7 @@ Points worth holding on to:
 
 ## Staleness and the Status board
 
-**What the process says.** A script compares the commit each code page describes with `main`; pages whose code changed materially become `stale`, and an issue is opened to review them, "once the corresponding tooling is installed" ([L362-L364](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L362-L364)). Only code pages record `main` commits; journals and explanations may link to branch commits ([L364-L365](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L364-L365)). A generated *Status board* lists existing pages by status, plus the `not-written` pages some page links to ([L353-L354](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L353-L354)).
+**What the process says.** A script compares the commit each code page describes with `main`; pages whose code changed materially become `stale` ([L375-L379](https://github.com/Motor-Learning-Lab/HILD/blob/81d43ad/HILD/process.md#L375-L379)). Only code pages record `main` commits; journals and explanations may link to branch commits ([L364-L365](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L364-L365)). A generated *Status board* lists existing pages by status, plus the `not-written` pages some page links to ([L353-L354](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L353-L354)).
 
 **What the reference script does** ([`wiki_status.py`](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/scripts/wiki_status.py#L1-L24)):
 
@@ -86,7 +86,7 @@ Points worth holding on to:
 
 The board is only as current as the last time the script was run.
 
-**No issue is opened automatically.** The process says "an issue is opened" for stale pages ([L362-L364](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L362-L364)), but no tool does this. The researcher decided on 2026-11-21 that, for now, the `stale` status is the signal: agents and the researcher search for it, and the Status board lists it. Automatic surfacing is future work, and the process text is being corrected under [scope #22](https://github.com/Motor-Learning-Lab/HILD/issues/22).
+**Nothing surfaces stale pages automatically yet.** For now the `stale` status is the signal: agents and you search for it, and the Status board lists it. Automatic surfacing is future work, [#23](https://github.com/Motor-Learning-Lab/HILD/issues/23) ([L375-L379](https://github.com/Motor-Learning-Lab/HILD/blob/81d43ad/HILD/process.md#L375-L379), corrected by [PR #25](https://github.com/Motor-Learning-Lab/HILD/pull/25); the earlier text promised an issue would be opened).
 
 ## Easy to get wrong
 

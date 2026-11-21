@@ -49,7 +49,7 @@ The skill asks for about fifteen lines, leading with what needs the human: **Nee
 
 ## What "automatic" means
 
-The process lists the orientation as happening at the "Start of every session (automatic)" ([L271](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L271)). The researcher clarified on 2026-11-21 that **automatic** means the orientation happens by default when a session opens, **without you having to ask for it**. It does not mean that one particular mechanism is required. The process text is being made explicit under [scope #22](https://github.com/Motor-Learning-Lab/HILD/issues/22).
+The process lists the orientation as happening at the "Start of every session (automatic)" ([L271](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L271)). **Automatic** means the orientation happens by default when a session opens, **without you having to ask for it**. If your first message asks for something else, the orientation is brief and your request is then handled. It does not mean that one particular mechanism is required ([L274-L279](https://github.com/Motor-Learning-Lab/HILD/blob/81d43ad/HILD/process.md#L274-L279), added by [PR #25](https://github.com/Motor-Learning-Lab/HILD/pull/25)).
 
 There are two ways to make it happen by default:
 

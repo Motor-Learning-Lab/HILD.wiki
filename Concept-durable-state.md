@@ -79,7 +79,7 @@ The lifecycle repeats this: update plan and journal at meaningful milestones whi
 
 ## Not yet specified
 
-**Where plan updates are committed between milestones.** The plan is "rewritten in place", with old versions "in `main`'s history" ([L488-L489](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L488-L489)). During work, the plan and journal are also updated on pull-request branches ([L107-L109](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L107-L109)). The process does not yet say which branch a plan update between milestones belongs on; the researcher confirmed on 2026-11-21 that this is unspecified. The process will say so explicitly ([scope #22](https://github.com/Motor-Learning-Lab/HILD/issues/22)).
+**Where plan updates are committed between milestones.** The plan is "rewritten in place", with old versions "in `main`'s history" ([L488-L489](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L488-L489)). During work, the plan and journal are also updated on pull-request branches ([L107-L109](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L107-L109)). Which branch a plan update made during open work belongs on is **not yet specified**, and the process now says so ([L505-L506](https://github.com/Motor-Learning-Lab/HILD/blob/81d43ad/HILD/process.md#L505-L506), added by [PR #25](https://github.com/Motor-Learning-Lab/HILD/pull/25)).
 
 ## Related pages
 

@@ -106,9 +106,9 @@ marks related wiki pages `needs-review`
 ([L301-L303](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L301-L303)). The debt is visible and gets
 scheduled rather than forgotten. **Any page whose subject the change
 alters becomes `needs-review`, including a page you had marked `understood`.**
-Approving a PR has never by itself meant that the related pages are understood.
-(The researcher clarified this on 2026-11-21; the process text is being updated
-under [scope #22](https://github.com/Motor-Learning-Lab/HILD/issues/22).) The trivial list starts conservative and the
+On every track, accepting a PR does not by itself mean that a related page is
+understood ([L308-L311](https://github.com/Motor-Learning-Lab/HILD/blob/81d43ad/HILD/process.md#L308-L311), [L362-L365](https://github.com/Motor-Learning-Lab/HILD/blob/81d43ad/HILD/process.md#L362-L365), added by
+[PR #25](https://github.com/Motor-Learning-Lab/HILD/pull/25)). The trivial list starts conservative and the
 researcher may recalibrate it ([L302-L303](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md#L302-L303)).
 
 **Example.** The agent proposed the full track for
