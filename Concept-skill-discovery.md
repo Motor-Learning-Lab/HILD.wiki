@@ -1,7 +1,7 @@
 | | |
 |---|---|
 | **Kind** | concept |
-| **Status** | draft |
+| **Status** | understood |
 | **Describes** | `integration/scope-12` at [`1ba9e05`](https://github.com/Motor-Learning-Lab/HILD/tree/1ba9e05) (not yet on `main`), after [PR #26](https://github.com/Motor-Learning-Lab/HILD/pull/26) |
 
 ## The idea
