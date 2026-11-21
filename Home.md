@@ -16,6 +16,10 @@ one who can mark a page `understood`. The [[Status-board]] lists every page by s
 - [[Concept-symlinks-across-platforms]]: how the `.claude/skills` link behaves on each platform, and what Claude Code on Windows actually sees.
 - [[Concept-platform-independence]]: how HILD copes with differences between operating systems: paths, text encoding, line endings, symbolic links, shells, file permissions and upper or lower case in names.
 
+## Resources
+
+- [[Resource-skill-authoring-guidance]]: what Anthropic, the open Agent Skills specification, OpenAI Codex and GitHub Copilot currently say about writing skills, and what it means for HILD ([scope #18](https://github.com/Motor-Learning-Lab/HILD/issues/18)).
+
 ## Page kinds
 
 Each page's name starts with its kind:

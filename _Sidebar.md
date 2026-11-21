@@ -8,3 +8,6 @@
 **Code** — none yet
 
 **Process** — none yet
+
+**Resources**
+- [[Resource-skill-authoring-guidance]]
