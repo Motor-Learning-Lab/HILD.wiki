@@ -1,7 +1,7 @@
 | | |
 |---|---|
 | **Kind** | guide |
-| **Status** | draft |
+| **Status** | understood |
 | **Describes** | A reading path through the concept pages, which describe [`HILD/process.md`](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md) on `integration/scope-12` at [`0688ae8`](https://github.com/Motor-Learning-Lab/HILD/tree/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36) (not yet on `main`) |
 
 ## What this guide is for
