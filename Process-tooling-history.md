@@ -40,7 +40,7 @@ The original project tested the orientation collector and compaction commands,
 but not live compaction. Some agents cannot expose the same startup data; a
 skill's presence does not establish that the agent discovered or followed it.
 The current state of an individual installation belongs in its
-[plan](plan.md) and installation verification report, not in this reusable
+[plan](https://github.com/Motor-Learning-Lab/HILD/blob/main/HILD/plan.md) and installation verification report, not in this reusable
 process specification.
 
 
