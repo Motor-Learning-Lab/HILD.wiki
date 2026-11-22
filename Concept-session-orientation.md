@@ -1,7 +1,7 @@
 | | |
 |---|---|
 | **Kind** | concept |
-| **Status** | draft |
+| **Status** | needs-revision |
 | **Describes** | [`HILD/process.md`](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/process.md), [`HILD/scripts/session_context.sh`](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/HILD/scripts/session_context.sh) and the [`hild-orient` skill](https://github.com/Motor-Learning-Lab/HILD/blob/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36/.agents/skills/hild-orient/SKILL.md) on `integration/scope-12` at [`0688ae8`](https://github.com/Motor-Learning-Lab/HILD/tree/0688ae84a0efb3060bfcd2d6ca31d6718f0e0b36) (not yet on `main`) |
 
 ## What this page is for
