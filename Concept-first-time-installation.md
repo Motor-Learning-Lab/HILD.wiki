@@ -2,9 +2,9 @@
 |---|---|
 | **Kind** | concept |
 | **Status** | draft |
-| **Describes** | [PR #11](https://github.com/Motor-Learning-Lab/HILD/pull/11) at [`938b741`](https://github.com/Motor-Learning-Lab/HILD/tree/938b741d1290248d0e8d78e18071e548e0db2664) (unmerged) |
+| **Describes** | [PR #11](https://github.com/Motor-Learning-Lab/HILD/pull/11) at [`938b741`](https://github.com/Motor-Learning-Lab/HILD/tree/938b741d1290248d0e8d78e18071e548e0db2664) (merged to `main` with [PR #30](https://github.com/Motor-Learning-Lab/HILD/pull/30)) |
 
-> **Changed since this commit.** [PR #26](https://github.com/Motor-Learning-Lab/HILD/pull/26) removed the `.claude/skills` link and the installer's refusal over Git symlink settings; Claude Code now finds the skills through `AGENTS.md` ([[Concept-skill-discovery]]). The consent steps and safety checks below are otherwise unchanged, but the line links point at the older commit.
+> **Changed since this commit.** [PR #26](https://github.com/Motor-Learning-Lab/HILD/pull/26) removed the `.claude/skills` link and the installer's refusal over Git symlink settings; Claude Code now finds the skills through `AGENTS.md` ([[Concept-skill-discovery]]). The consent steps and safety checks below are otherwise unchanged, but the line links point at the older commit. Both changes are on `main` since [`9f48e17`](https://github.com/Motor-Learning-Lab/HILD/commit/9f48e17fe7b7e4209b22461d869e61518d4e4c5e). A live installation following these steps was tested on 2026-11-22 ([results](https://github.com/Motor-Learning-Lab/HILD/issues/12#issuecomment-7071278845)); it showed that installation does not raise GitHub's merge settings ([#28](https://github.com/Motor-Learning-Lab/HILD/issues/28)).
 
 ## The idea
 

@@ -1,8 +1,8 @@
 | | |
 |---|---|
 | **Kind** | concept |
-| **Status** | understood |
-| **Describes** | `integration/scope-12` at [`1ba9e05`](https://github.com/Motor-Learning-Lab/HILD/tree/1ba9e05) (not yet on `main`), after [PR #26](https://github.com/Motor-Learning-Lab/HILD/pull/26) |
+| **Status** | needs-review |
+| **Describes** | `main` at [`9f48e17`](https://github.com/Motor-Learning-Lab/HILD/tree/9f48e17fe7b7e4209b22461d869e61518d4e4c5e), where [PR #30](https://github.com/Motor-Learning-Lab/HILD/pull/30) brought [PR #26](https://github.com/Motor-Learning-Lab/HILD/pull/26) |
 
 ## The idea
 
@@ -10,15 +10,15 @@ HILD keeps **one** copy of its skills, in `.agents/skills/hild-*/SKILL.md`. Each
 
 - **Codex and Copilot** read `.agents/skills/` directly.
 - **Claude Code** loads native skills only from `.claude/skills/`, and loads other files only when `CLAUDE.md` imports them with an `@path` line. So HILD points Claude Code at the skills through `AGENTS.md`:
-  - the installer writes a `CLAUDE.md` containing the line `@AGENTS.md`, so `AGENTS.md` is loaded into every Claude session ([install_hild.py L153-L157](https://github.com/Motor-Learning-Lab/HILD/blob/1ba9e05/HILD/scripts/install_hild.py#L153-L157));
-  - `AGENTS.md` contains a **skills index**: one line per skill, with its path and its description, copied from the skill's own frontmatter when HILD is installed ([L104-L116](https://github.com/Motor-Learning-Lab/HILD/blob/1ba9e05/HILD/scripts/install_hild.py#L104-L116), [L139-L150](https://github.com/Motor-Learning-Lab/HILD/blob/1ba9e05/HILD/scripts/install_hild.py#L139-L150));
+  - the installer writes a `CLAUDE.md` containing the line `@AGENTS.md`, so `AGENTS.md` is loaded into every Claude session ([install_hild.py L153-L157](https://github.com/Motor-Learning-Lab/HILD/blob/9f48e17/HILD/scripts/install_hild.py#L153-L157));
+  - `AGENTS.md` contains a **skills index**: one line per skill, with its path and its description, copied from the skill's own frontmatter when HILD is installed ([L104-L116](https://github.com/Motor-Learning-Lab/HILD/blob/9f48e17/HILD/scripts/install_hild.py#L104-L116), [L139-L150](https://github.com/Motor-Learning-Lab/HILD/blob/9f48e17/HILD/scripts/install_hild.py#L139-L150));
   - when a request fits a description, Claude reads that skill's file and follows it.
 
-The arrangement is [decision 0009](https://github.com/Motor-Learning-Lab/HILD/blob/1ba9e05/HILD/decisions/0009-claude-skills-via-agents-md.md), merged with PR #26.
+The arrangement is [decision 0009](https://github.com/Motor-Learning-Lab/HILD/blob/9f48e17/HILD/decisions/0009-claude-skills-via-agents-md.md), accepted.
 
 ## What `--verify` checks
 
-After installation, `install_hild.py --verify` fails if `CLAUDE.md` lacks the `@AGENTS.md` line (when Claude Code was selected), if `AGENTS.md` lists no skills, or if a listed skill file is missing ([L301-L313](https://github.com/Motor-Learning-Lab/HILD/blob/1ba9e05/HILD/scripts/install_hild.py#L301-L313)).
+After installation, `install_hild.py --verify` fails if `CLAUDE.md` lacks the `@AGENTS.md` line (when Claude Code was selected), if `AGENTS.md` lists no skills, or if a listed skill file is missing ([L301-L313](https://github.com/Motor-Learning-Lab/HILD/blob/9f48e17/HILD/scripts/install_hild.py#L301-L313)).
 
 ## What this gives up
 
@@ -34,10 +34,10 @@ Until PR #26 the installer made `.claude/skills` a symbolic link to `../.agents/
 - **`CLAUDE.md` must import, not link.** A Markdown link `[AGENTS.md](AGENTS.md)` loads nothing; only the `@AGENTS.md` line does.
 - **Session-start hooks can steer skill choice.** In scope #19 the hook's wording made Claude load the orientation skill even when asked to start work. The wording was changed in PR #26; see [[Concept-session-orientation]].
 
-## Not yet tested
+## What has been tested
 
-- A live, interactive onboarding with this arrangement. That is the [scope #12](https://github.com/Motor-Learning-Lab/HILD/issues/12) onboarding test.
-- Codex and Copilot finding the skills in a live session.
+- **A live onboarding with Claude Code on Windows** ran on 2026-11-22 ([results](https://github.com/Motor-Learning-Lab/HILD/issues/12#issuecomment-7071278845)). A fresh session found `hild-orient` through the index. It still called discovery "only partly" working and suggested adding `.claude/skills`, because nothing tells it the index is the intended route ([#29](https://github.com/Motor-Learning-Lab/HILD/issues/29)).
+- **Not yet tested:** Codex and Copilot finding the skills in a live session.
 
 ## Related pages
 
