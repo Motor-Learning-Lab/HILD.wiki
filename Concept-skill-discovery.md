@@ -2,7 +2,7 @@
 |---|---|
 | **Kind** | concept |
 | **Status** | needs-review |
-| **Describes** | `main` at [`9f48e17`](https://github.com/Motor-Learning-Lab/HILD/tree/9f48e17fe7b7e4209b22461d869e61518d4e4c5e), where [PR #30](https://github.com/Motor-Learning-Lab/HILD/pull/30) brought [PR #26](https://github.com/Motor-Learning-Lab/HILD/pull/26) |
+| **Describes** | `main` at [`9f48e17`](https://github.com/Motor-Learning-Lab/HILD/tree/9f48e17fe7b7e4209b22461d869e61518d4e4c5e), where [PR #30](https://github.com/Motor-Learning-Lab/HILD/pull/30) brought [PR #26](https://github.com/Motor-Learning-Lab/HILD/pull/26); the index wording as of [`4499344`](https://github.com/Motor-Learning-Lab/HILD/tree/4499344c59c7aa1e41e5598b81a437e0ee1156d1) ([PR #31](https://github.com/Motor-Learning-Lab/HILD/pull/31)) |
 
 ## The idea
 
@@ -13,6 +13,7 @@ HILD keeps **one** copy of its skills, in `.agents/skills/hild-*/SKILL.md`. Each
   - the installer writes a `CLAUDE.md` containing the line `@AGENTS.md`, so `AGENTS.md` is loaded into every Claude session ([install_hild.py L153-L157](https://github.com/Motor-Learning-Lab/HILD/blob/9f48e17/HILD/scripts/install_hild.py#L153-L157));
   - `AGENTS.md` contains a **skills index**: one line per skill, with its path and its description, copied from the skill's own frontmatter when HILD is installed ([L104-L116](https://github.com/Motor-Learning-Lab/HILD/blob/9f48e17/HILD/scripts/install_hild.py#L104-L116), [L139-L150](https://github.com/Motor-Learning-Lab/HILD/blob/9f48e17/HILD/scripts/install_hild.py#L139-L150));
   - when a request fits a description, Claude reads that skill's file and follows it.
+  - the index says this route is intended, that there are no `/hild-*` commands, and to ask for a skill by name ([L146-L151 at `4499344`](https://github.com/Motor-Learning-Lab/HILD/blob/4499344c59c7aa1e41e5598b81a437e0ee1156d1/HILD/scripts/install_hild.py#L146-L151)). [PR #31](https://github.com/Motor-Learning-Lab/HILD/pull/31) added this after the onboarding test ([#29](https://github.com/Motor-Learning-Lab/HILD/issues/29)).
 
 The arrangement is [decision 0009](https://github.com/Motor-Learning-Lab/HILD/blob/9f48e17/HILD/decisions/0009-claude-skills-via-agents-md.md), accepted.
 
@@ -36,7 +37,7 @@ Until PR #26 the installer made `.claude/skills` a symbolic link to `../.agents/
 
 ## What has been tested
 
-- **A live onboarding with Claude Code on Windows** ran on 2026-11-22 ([results](https://github.com/Motor-Learning-Lab/HILD/issues/12#issuecomment-7071278845)). A fresh session found `hild-orient` through the index. It still called discovery "only partly" working and suggested adding `.claude/skills`, because nothing tells it the index is the intended route ([#29](https://github.com/Motor-Learning-Lab/HILD/issues/29)).
+- **A live onboarding with Claude Code on Windows** ran on 2026-11-22 ([results](https://github.com/Motor-Learning-Lab/HILD/issues/12#issuecomment-7071278845)). A fresh session found `hild-orient` through the index. It still called discovery "only partly" working and suggested adding `.claude/skills`, because nothing tells it the index is the intended route ([#29](https://github.com/Motor-Learning-Lab/HILD/issues/29)). PR #31 added that statement to the index; whether a fresh session now accepts the route is **not yet tested**.
 - **Not yet tested:** Codex and Copilot finding the skills in a live session.
 
 ## Related pages
