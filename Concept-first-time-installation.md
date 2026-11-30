@@ -1,7 +1,7 @@
 | | |
 |---|---|
 | **Kind** | concept |
-| **Status** | draft |
+| **Status** | understood |
 | **Describes** | The [installer](https://github.com/Motor-Learning-Lab/HILD/blob/3bb0942768fab739f1ce912be4ca5dc4ccaa3de1/HILD/scripts/install_hild.py), the [first-install companion](https://github.com/Motor-Learning-Lab/HILD/blob/3bb0942768fab739f1ce912be4ca5dc4ccaa3de1/.agents/skills/hild-integrate/first-install.md) and the [installation topic](https://github.com/Motor-Learning-Lab/HILD/blob/3bb0942768fab739f1ce912be4ca5dc4ccaa3de1/HILD/process/installation.md) on `main` at [`3bb0942`](https://github.com/Motor-Learning-Lab/HILD/tree/3bb0942768fab739f1ce912be4ca5dc4ccaa3de1) |
 
 ## The idea
