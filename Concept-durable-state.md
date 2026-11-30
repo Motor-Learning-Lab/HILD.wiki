@@ -81,9 +81,27 @@ Independent work adds *permission points* to the journal ([L122-L124](https://gi
 - **Committing a decision straight to `main`.** The process forbids it ([L193-L194](https://github.com/Motor-Learning-Lab/HILD/blob/52e30f6590285e110babafddaf242f0e1624c9fe/HILD/process.md#L193-L194)).
 - **Described is not installed.** The compaction hooks are described, but "a procedure described here is not evidence that it has been installed or tested" ([L33-L35](https://github.com/Motor-Learning-Lab/HILD/blob/52e30f6590285e110babafddaf242f0e1624c9fe/HILD/process.md#L33-L35)).
 
-## Not yet specified
+## Where updates are committed, and when they are decisions
 
-**Where plan updates are committed during open work.** The plan is rewritten in place, with old versions in `main`'s history, and it is also updated during work ([process L59](https://github.com/Motor-Learning-Lab/HILD/blob/52e30f6590285e110babafddaf242f0e1624c9fe/HILD/process.md#L59), [L66-L67](https://github.com/Motor-Learning-Lab/HILD/blob/52e30f6590285e110babafddaf242f0e1624c9fe/HILD/process.md#L66-L67)). Which branch a plan update made during open work belongs on is **not yet specified**, and the topic file says so ([L13-L14](https://github.com/Motor-Learning-Lab/HILD/blob/52e30f6590285e110babafddaf242f0e1624c9fe/HILD/process/plan-and-journal.md#L13-L14)). Resolving the `hild-journal` skill's contradictory wording on this is part of [scope #18](https://github.com/Motor-Learning-Lab/HILD/issues/18).
+This section describes `main` at [`3bb0942`](https://github.com/Motor-Learning-Lab/HILD/commit/3bb0942768fab739f1ce912be4ca5dc4ccaa3de1), after [PR #52](https://github.com/Motor-Learning-Lab/HILD/pull/52) ([scope #42](https://github.com/Motor-Learning-Lab/HILD/issues/42)). The process separates two kinds of update ([process §5, L201-L207](https://github.com/Motor-Learning-Lab/HILD/blob/3bb0942768fab739f1ce912be4ca5dc4ccaa3de1/HILD/process.md#L201-L207)):
+
+- **Recording what happened is memory, not a decision.** Journal entries, and plan updates that only record finished work, are committed straight to `main` at each milestone, even while a PR is open. The agent needs no approval, and reports them to you.
+- **Changing what you intend to do is a decision,** handled in proportion to its size. The prospective plan is the goals, the order or content of the next steps, and what is deferred ([topic, L13-L15](https://github.com/Motor-Learning-Lab/HILD/blob/3bb0942768fab739f1ce912be4ca5dc4ccaa3de1/HILD/process/plan-and-journal.md#L13-L15)).
+
+How a change to the prospective plan is handled is a judgment, not a fixed procedure ([topic, L33-L42](https://github.com/Motor-Learning-Lab/HILD/blob/3bb0942768fab739f1ce912be4ca5dc4ccaa3de1/HILD/process/plan-and-journal.md#L33-L42)):
+
+| Change | How it is handled |
+|---|---|
+| Small | Made on `main` and reported. It needs no scope or PR of its own |
+| Arises while working on a PR | Can be part of that PR without amending the scope, perhaps with a comment on the scope issue |
+| New intended work | Needs a scope |
+| Mixed with recording | Follows whichever rule its prospective part falls under |
+
+- **Example:** "PR #12 is merged" is recording. "Do the calibration before the model fit" changes the prospective plan.
+- **A plan change does not need a decision record by itself.** One is written when future work should be able to recover the choice and its reasons. It still reaches `main` only through a reviewed PR.
+- **Small fixes to other files** still go straight to `main` only when you explicitly allow it ([process §2, L81-L84](https://github.com/Motor-Learning-Lab/HILD/blob/3bb0942768fab739f1ce912be4ca5dc4ccaa3de1/HILD/process.md#L81-L84)).
+
+[Decision 0014](https://github.com/Motor-Learning-Lab/HILD/blob/3bb0942768fab739f1ce912be4ca5dc4ccaa3de1/HILD/decisions/0014-recording-needs-no-approval.md) gives the reasons.
 
 ## Related pages
 
