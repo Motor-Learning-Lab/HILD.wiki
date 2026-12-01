@@ -1,7 +1,7 @@
 | | |
 |---|---|
 | **Kind** | resource |
-| **Status** | draft |
+| **Status** | understood |
 | **Describes** | Published skill-authoring guidance as read on 2026-11-21, for [scope #18](https://github.com/Motor-Learning-Lab/HILD/issues/18) step 1 |
 
 ## What this page is
